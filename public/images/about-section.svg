@@ -1,0 +1,214 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f9f5f0"/>
+  
+  <!-- Decorative background shape -->
+  <circle cx="200" cy="150" r="180" fill="#e8d4ba" opacity="0.3"/>
+  <circle cx="1000" cy="650" r="200" fill="#d4b896" opacity="0.2"/>
+  
+  <!-- Main illustration - Coffee brewing scene -->
+  
+  <!-- Pour-over coffee setup (left side) -->
+  <g id="pour-over">
+    <!-- Dripper stand -->
+    <rect x="150" y="250" width="8" height="350" fill="#2c2c2c"/>
+    <rect x="142" y="245" width="24" height="10" fill="#2c2c2c" rx="2"/>
+    <rect x="130" y="595" width="48" height="12" fill="#2c2c2c" rx="3"/>
+    
+    <!-- Horizontal bar -->
+    <rect x="158" y="280" width="150" height="6" fill="#2c2c2c"/>
+    
+    <!-- Pour-over dripper -->
+    <path d="M 220 290 L 180 350 L 180 360 L 260 360 L 260 350 Z" fill="#e8e8e8" opacity="0.8"/>
+    <path d="M 185 355 Q 220 370 255 355" fill="#d4d4d4"/>
+    <!-- Coffee grounds -->
+    <ellipse cx="220" cy="315" rx="35" ry="8" fill="#4a3728"/>
+    
+    <!-- Water stream -->
+    <rect x="218" y="200" width="4" height="85" fill="#4a9fd9" opacity="0.4"/>
+    <ellipse cx="220" cy="200" rx="3" ry="2" fill="#4a9fd9" opacity="0.4"/>
+    
+    <!-- Dripping coffee -->
+    <rect x="218" y="360" width="4" height="45" fill="#3d2817" opacity="0.6"/>
+    <circle cx="220" cy="408" r="3" fill="#3d2817" opacity="0.6"/>
+    <circle cx="220" cy="418" r="3" fill="#3d2817" opacity="0.6"/>
+    
+    <!-- Carafe below -->
+    <path d="M 180 410 L 180 520 Q 180 540 200 540 L 240 540 Q 260 540 260 520 L 260 410 Z" fill="transparent" stroke="#2c2c2c" stroke-width="3"/>
+    <!-- Coffee inside carafe -->
+    <path d="M 185 470 L 185 520 Q 185 535 200 535 L 240 535 Q 255 535 255 520 L 255 470 Z" fill="#4a3728" opacity="0.7"/>
+    <!-- Handle -->
+    <path d="M 260 440 Q 285 440 285 460 Q 285 480 260 480" stroke="#2c2c2c" stroke-width="3" fill="none"/>
+    <!-- Carafe top -->
+    <ellipse cx="220" cy="410" rx="40" ry="12" fill="#e8e8e8" opacity="0.5"/>
+  </g>
+  
+  <!-- Coffee beans scattered (decorative) -->
+  <g id="coffee-beans">
+    <!-- Bean 1 -->
+    <ellipse cx="120" cy="620" rx="12" ry="18" fill="#4a3728" transform="rotate(25 120 620)"/>
+    <line x1="120" y1="605" x2="120" y2="635" stroke="#6b4423" stroke-width="2"/>
+    
+    <!-- Bean 2 -->
+    <ellipse cx="350" cy="680" rx="14" ry="20" fill="#4a3728" transform="rotate(-15 350 680)"/>
+    <line x1="350" y1="663" x2="350" y2="697" stroke="#6b4423" stroke-width="2"/>
+    
+    <!-- Bean 3 -->
+    <ellipse cx="90" cy="540" rx="11" ry="16" fill="#4a3728" transform="rotate(40 90 540)"/>
+    <line x1="90" y1="527" x2="90" y2="553" stroke="#6b4423" stroke-width="2"/>
+    
+    <!-- Bean 4 -->
+    <ellipse cx="330" cy="200" rx="13" ry="19" fill="#4a3728" transform="rotate(-30 330 200)"/>
+    <line x1="330" y1="184" x2="330" y2="216" stroke="#6b4423" stroke-width="2"/>
+    
+    <!-- Bean 5 -->
+    <ellipse cx="1050" cy="150" rx="12" ry="17" fill="#4a3728" transform="rotate(20 1050 150)"/>
+    <line x1="1050" y1="135" x2="1050" y2="165" stroke="#6b4423" stroke-width="2"/>
+  </g>
+  
+  <!-- Center - Coffee cup with latte art -->
+  <g id="coffee-cup">
+    <!-- Saucer -->
+    <ellipse cx="600" cy="520" rx="85" ry="25" fill="#e8e8e8"/>
+    <ellipse cx="600" cy="517" rx="75" ry="22" fill="#f5f5f5"/>
+    
+    <!-- Cup body -->
+    <path d="M 530 520 L 540 420 Q 540 400 560 400 L 640 400 Q 660 400 660 420 L 670 520 Z" fill="#fff"/>
+    <path d="M 535 515 L 544 425 Q 544 408 560 408 L 640 408 Q 656 408 656 425 L 665 515 Z" fill="#f9f9f9"/>
+    
+    <!-- Handle -->
+    <path d="M 670 450 Q 705 450 705 470 Q 705 490 670 490" stroke="#e8e8e8" stroke-width="5" fill="none"/>
+    
+    <!-- Coffee surface -->
+    <ellipse cx="600" cy="400" rx="50" ry="15" fill="#8b6f47"/>
+    
+    <!-- Latte art - heart design -->
+    <ellipse cx="600" cy="398" rx="42" ry="12" fill="#d4a574"/>
+    <path d="M 580 395 Q 590 385 600 395 Q 610 385 620 395 Q 615 405 600 415 Q 585 405 580 395" fill="#f5f5f5"/>
+    <!-- Highlight on coffee -->
+    <ellipse cx="585" cy="395" rx="8" ry="3" fill="#e8d4ba" opacity="0.6"/>
+  </g>
+  
+  <!-- Right side - Coffee plant branch -->
+  <g id="coffee-plant">
+    <!-- Branch -->
+    <path d="M 900 250 Q 920 300 900 350 Q 920 400 900 450 Q 920 500 900 550" stroke="#6b5442" stroke-width="6" fill="none"/>
+    
+    <!-- Leaves -->
+    <ellipse cx="860" cy="280" rx="35" ry="15" fill="#4a7c59" transform="rotate(-30 860 280)"/>
+    <ellipse cx="940" cy="290" rx="38" ry="16" fill="#5c9b6f" transform="rotate(25 940 290)"/>
+    
+    <ellipse cx="870" cy="330" rx="40" ry="17" fill="#5c9b6f" transform="rotate(-25 870 330)"/>
+    <ellipse cx="930" cy="340" rx="36" ry="15" fill="#4a7c59" transform="rotate(30 930 340)"/>
+    
+    <ellipse cx="860" cy="380" rx="37" ry="16" fill="#4a7c59" transform="rotate(-28 860 380)"/>
+    <ellipse cx="935" cy="395" rx="39" ry="17" fill="#5c9b6f" transform="rotate(22 935 395)"/>
+    
+    <ellipse cx="865" cy="440" rx="38" ry="16" fill="#5c9b6f" transform="rotate(-32 865 440)"/>
+    <ellipse cx="940" cy="445" rx="35" ry="15" fill="#4a7c59" transform="rotate(28 940 445)"/>
+    
+    <ellipse cx="870" cy="490" rx="36" ry="16" fill="#4a7c59" transform="rotate(-26 870 490)"/>
+    <ellipse cx="930" cy="500" rx="40" ry="17" fill="#5c9b6f" transform="rotate(24 930 500)"/>
+    
+    <!-- Coffee cherries (berries) -->
+    <circle cx="875" cy="310" r="8" fill="#c44545"/>
+    <circle cx="885" cy="308" r="8" fill="#d45555"/>
+    
+    <circle cx="925" cy="365" r="9" fill="#c44545"/>
+    <circle cx="936" cy="363" r="9" fill="#d45555"/>
+    
+    <circle cx="870" cy="420" r="8" fill="#d45555"/>
+    <circle cx="880" cy="418" r="8" fill="#c44545"/>
+    
+    <circle cx="920" cy="475" r="9" fill="#c44545"/>
+    <circle cx="931" cy="473" r="9" fill="#d45555"/>
+  </g>
+  
+  <!-- Bottom - Coffee roasting visualization -->
+  <g id="roasting">
+    <!-- Roasting drum (simplified) -->
+    <ellipse cx="450" cy="700" rx="90" ry="30" fill="#3d3d3d"/>
+    <rect x="360" y="670" width="180" height="30" fill="#4a4a4a"/>
+    <ellipse cx="450" cy="670" rx="90" ry="30" fill="#5a5a5a"/>
+    
+    <!-- Roasted beans visible -->
+    <ellipse cx="430" cy="680" rx="8" ry="12" fill="#2c1810"/>
+    <ellipse cx="455" cy="675" rx="9" ry="13" fill="#3d2817"/>
+    <ellipse cx="470" cy="682" rx="8" ry="11" fill="#2c1810"/>
+    
+    <!-- Heat waves -->
+    <path d="M 400 720 Q 405 735 400 750" stroke="#ff6b35" stroke-width="2" fill="none" opacity="0.4"/>
+    <path d="M 430 720 Q 435 735 430 750" stroke="#ff8c42" stroke-width="2" fill="none" opacity="0.4"/>
+    <path d="M 460 720 Q 465 735 460 750" stroke="#ff6b35" stroke-width="2" fill="none" opacity="0.4"/>
+    <path d="M 490 720 Q 495 735 490 750" stroke="#ff8c42" stroke-width="2" fill="none" opacity="0.4"/>
+  </g>
+  
+  <!-- Grinder illustration (right bottom) -->
+  <g id="grinder">
+    <!-- Base -->
+    <rect x="950" y="680" width="140" height="80" fill="#2c2c2c" rx="5"/>
+    <!-- Body -->
+    <rect x="960" y="600" width="120" height="85" fill="#4a4a4a" rx="3"/>
+    <!-- Hopper (top) -->
+    <path d="M 975 600 L 965 550 L 1065 550 L 1055 600 Z" fill="#d4d4d4" opacity="0.6"/>
+    <!-- Beans in hopper -->
+    <ellipse cx="1000" cy="565" rx="6" ry="9" fill="#4a3728"/>
+    <ellipse cx="1020" cy="568" rx="7" ry="10" fill="#3d2817"/>
+    <ellipse cx="1040" cy="563" rx="6" ry="9" fill="#4a3728"/>
+    
+    <!-- Dial -->
+    <circle cx="1020" cy="640" r="25" fill="#6b6b6b"/>
+    <circle cx="1020" cy="640" r="20" fill="#8b8b8b"/>
+    <line x1="1020" y1="640" x2="1020" y2="625" stroke="#2c2c2c" stroke-width="3"/>
+    
+    <!-- Ground coffee coming out -->
+    <rect x="1005" y="760" width="30" height="25" fill="#3d2817" opacity="0.7"/>
+  </g>
+  
+  <!-- Decorative text elements -->
+  <text x="600" y="100" font-family="Georgia, serif" font-size="48" fill="#4a3728" text-anchor="middle" font-weight="bold">Crafted with Care</text>
+  
+  <text x="600" y="145" font-family="Arial, sans-serif" font-size="20" fill="#6b5442" text-anchor="middle" font-style="italic">From bean to cup, every step matters</text>
+  
+  <!-- Small icons with labels at bottom -->
+  <!-- Sourcing -->
+  <g id="icon-sourcing">
+    <circle cx="180" cy="750" r="20" fill="#5c9b6f" opacity="0.3"/>
+    <path d="M 175 745 Q 180 735 185 745" fill="none" stroke="#4a7c59" stroke-width="2"/>
+    <ellipse cx="180" cy="748" rx="3" ry="5" fill="#4a7c59"/>
+    <text x="180" y="785" font-family="Arial, sans-serif" font-size="14" fill="#4a3728" text-anchor="middle">Ethical Sourcing</text>
+  </g>
+  
+  <!-- Roasting -->
+  <g id="icon-roasting">
+    <circle cx="380" cy="750" r="20" fill="#ff8c42" opacity="0.3"/>
+    <path d="M 375 755 Q 378 745 381 755" fill="none" stroke="#ff6b35" stroke-width="2"/>
+    <path d="M 380 755 Q 383 745 386 755" fill="none" stroke="#ff6b35" stroke-width="2"/>
+    <text x="380" y="785" font-family="Arial, sans-serif" font-size="14" fill="#4a3728" text-anchor="middle">Fresh Roasted</text>
+  </g>
+  
+  <!-- Expert -->
+  <g id="icon-expert">
+    <circle cx="580" cy="750" r="20" fill="#8b6f47" opacity="0.3"/>
+    <circle cx="580" cy="745" r="6" fill="#4a3728"/>
+    <path d="M 568 755 Q 580 765 592 755" fill="none" stroke="#4a3728" stroke-width="2"/>
+    <text x="580" y="785" font-family="Arial, sans-serif" font-size="14" fill="#4a3728" text-anchor="middle">Expert Baristas</text>
+  </g>
+  
+  <!-- Community -->
+  <g id="icon-community">
+    <circle cx="780" cy="750" r="20" fill="#d4a574" opacity="0.3"/>
+    <circle cx="775" cy="748" r="4" fill="#8b6f47"/>
+    <circle cx="785" cy="748" r="4" fill="#8b6f47"/>
+    <path d="M 770 755 Q 780 760 790 755" fill="none" stroke="#8b6f47" stroke-width="2"/>
+    <text x="780" y="785" font-family="Arial, sans-serif" font-size="14" fill="#4a3728" text-anchor="middle">Community Focus</text>
+  </g>
+  
+  <!-- Sustainability -->
+  <g id="icon-sustainability">
+    <circle cx="980" cy="750" r="20" fill="#4a7c59" opacity="0.3"/>
+    <circle cx="980" cy="750" r="12" fill="none" stroke="#5c9b6f" stroke-width="2"/>
+    <path d="M 975 745 L 980 740 L 985 745" fill="none" stroke="#5c9b6f" stroke-width="2"/>
+    <text x="980" y="785" font-family="Arial, sans-serif" font-size="14" fill="#4a3728" text-anchor="middle">Sustainable</text>
+  </g>
+</svg>

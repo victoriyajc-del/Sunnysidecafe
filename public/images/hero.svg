@@ -1,0 +1,156 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#f5e6d3"/>
+  
+  <!-- Back wall -->
+  <rect x="0" y="0" width="1920" height="700" fill="#d4b896"/>
+  
+  <!-- Floor -->
+  <path d="M 0 700 L 0 1080 L 1920 1080 L 1920 700 Z" fill="#8b6f47"/>
+  
+  <!-- Wood floor planks -->
+  <line x1="0" y1="750" x2="1920" y2="750" stroke="#7a5f3d" stroke-width="2" opacity="0.3"/>
+  <line x1="0" y1="820" x2="1920" y2="820" stroke="#7a5f3d" stroke-width="2" opacity="0.3"/>
+  <line x1="0" y1="890" x2="1920" y2="890" stroke="#7a5f3d" stroke-width="2" opacity="0.3"/>
+  <line x1="0" y1="960" x2="1920" y2="960" stroke="#7a5f3d" stroke-width="2" opacity="0.3"/>
+  <line x1="0" y1="1030" x2="1920" y2="1030" stroke="#7a5f3d" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Large window with natural light -->
+  <rect x="300" y="100" width="600" height="450" fill="#e8f4f8" opacity="0.7"/>
+  <rect x="305" y="105" width="590" height="440" fill="#fff5e6" opacity="0.5"/>
+  <!-- Window panes -->
+  <line x1="600" y1="100" x2="600" y2="550" stroke="#a8886f" stroke-width="8"/>
+  <line x1="300" y1="325" x2="900" y2="325" stroke="#a8886f" stroke-width="8"/>
+  
+  <!-- Shelf on wall with coffee equipment -->
+  <rect x="1100" y="250" width="600" height="30" fill="#6b4423"/>
+  <rect x="1100" y="280" width="600" height="8" fill="#52341a"/>
+  
+  <!-- Coffee machine on shelf -->
+  <rect x="1150" y="150" width="180" height="100" fill="#2c2c2c" rx="5"/>
+  <rect x="1160" y="160" width="160" height="80" fill="#3d3d3d" rx="3"/>
+  <circle cx="1240" cy="200" r="25" fill="#c4a57b"/>
+  <rect x="1235" y="175" width="10" height="30" fill="#8b6f47"/>
+  
+  <!-- Coffee grinder -->
+  <rect x="1380" y="180" width="100" height="70" fill="#d4a574" rx="5"/>
+  <circle cx="1430" cy="170" r="30" fill="#8b6f47"/>
+  <circle cx="1430" cy="170" r="20" fill="#6b4423"/>
+  
+  <!-- Cups on shelf -->
+  <ellipse cx="1550" cy="280" rx="20" ry="8" fill="#c4a57b"/>
+  <rect x="1530" y="230" width="40" height="50" fill="#fff" opacity="0.9"/>
+  <ellipse cx="1550" cy="230" rx="20" ry="8" fill="#e8e8e8"/>
+  
+  <ellipse cx="1620" cy="280" rx="20" ry="8" fill="#c4a57b"/>
+  <rect x="1600" y="230" width="40" height="50" fill="#fff" opacity="0.9"/>
+  <ellipse cx="1620" cy="230" rx="20" ry="8" fill="#e8e8e8"/>
+  
+  <!-- Pendant lights -->
+  <line x1="500" y1="0" x2="500" y2="180" stroke="#2c2c2c" stroke-width="2"/>
+  <ellipse cx="500" cy="200" rx="60" ry="20" fill="#d4a574"/>
+  <path d="M 440 200 Q 500 250 560 200" fill="#f4d9a6"/>
+  <circle cx="500" cy="200" r="45" fill="#fff4e6" opacity="0.3"/>
+  
+  <line x1="1400" y1="0" x2="1400" y2="180" stroke="#2c2c2c" stroke-width="2"/>
+  <ellipse cx="1400" cy="200" rx="60" ry="20" fill="#d4a574"/>
+  <path d="M 1340 200 Q 1400 250 1460 200" fill="#f4d9a6"/>
+  <circle cx="1400" cy="200" r="45" fill="#fff4e6" opacity="0.3"/>
+  
+  <!-- Wooden table (left) -->
+  <ellipse cx="450" cy="780" rx="200" ry="60" fill="#8b6f47"/>
+  <rect x="250" y="780" width="400" height="25" fill="#a0825c"/>
+  <rect x="250" y="805" width="400" height="8" fill="#6b4423"/>
+  <!-- Table legs -->
+  <rect x="280" y="810" width="20" height="180" fill="#6b4423"/>
+  <rect x="600" y="810" width="20" height="180" fill="#6b4423"/>
+  
+  <!-- Coffee and pastry on left table -->
+  <ellipse cx="380" cy="760" rx="35" ry="12" fill="#4a3728"/>
+  <path d="M 345 760 Q 380 720 415 760" fill="#6b4423"/>
+  <ellipse cx="380" cy="720" rx="35" ry="12" fill="#3d2817"/>
+  <!-- Steam -->
+  <path d="M 360 700 Q 355 680 360 660" stroke="#d4d4d4" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 380 695 Q 385 675 380 655" stroke="#d4d4d4" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 400 700 Q 405 680 400 660" stroke="#d4d4d4" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- Pastry plate -->
+  <ellipse cx="520" cy="770" rx="45" ry="15" fill="#e8e8e8"/>
+  <ellipse cx="520" cy="755" rx="35" ry="25" fill="#d4a574"/>
+  <path d="M 490 755 Q 520 740 550 755" fill="#c4956d"/>
+  
+  <!-- Wooden table (right) -->
+  <ellipse cx="1450" cy="850" rx="220" ry="70" fill="#8b6f47"/>
+  <rect x="1230" y="850" width="440" height="28" fill="#a0825c"/>
+  <rect x="1230" y="878" width="440" height="10" fill="#6b4423"/>
+  <!-- Table legs -->
+  <rect x="1265" y="885" width="22" height="195" fill="#6b4423"/>
+  <rect x="1605" y="885" width="22" height="195" fill="#6b4423"/>
+  
+  <!-- Laptop on right table -->
+  <rect x="1340" y="815" width="160" height="10" fill="#2c2c2c"/>
+  <rect x="1350" y="770" width="140" height="45" fill="#3d3d3d" rx="2"/>
+  <rect x="1355" y="775" width="130" height="35" fill="#4a5f7f"/>
+  
+  <!-- Coffee cup on right table -->
+  <ellipse cx="1560" cy="835" rx="30" ry="10" fill="#4a3728"/>
+  <path d="M 1530 835 Q 1560 800 1590 835" fill="#6b4423"/>
+  <ellipse cx="1560" cy="800" rx="30" ry="10" fill="#3d2817"/>
+  <!-- Handle -->
+  <path d="M 1590 815 Q 1610 815 1610 825 Q 1610 835 1590 835" stroke="#6b4423" stroke-width="4" fill="none"/>
+  
+  <!-- Potted plant (left side) -->
+  <ellipse cx="180" cy="900" rx="60" ry="20" fill="#8b6f47"/>
+  <path d="M 120 900 Q 180 850 240 900" fill="#a0825c"/>
+  <rect x="165" y="850" width="30" height="50" fill="#6b4423"/>
+  <!-- Leaves -->
+  <ellipse cx="150" cy="820" rx="25" ry="45" fill="#4a7c59" transform="rotate(-20 150 820)"/>
+  <ellipse cx="180" cy="800" rx="30" ry="50" fill="#5c9b6f"/>
+  <ellipse cx="210" cy="820" rx="25" ry="45" fill="#4a7c59" transform="rotate(20 210 820)"/>
+  <ellipse cx="165" cy="850" rx="20" ry="35" fill="#5c9b6f" transform="rotate(-30 165 850)"/>
+  <ellipse cx="195" cy="850" rx="20" ry="35" fill="#5c9b6f" transform="rotate(30 195 850)"/>
+  
+  <!-- Potted plant (right side) -->
+  <ellipse cx="1750" cy="950" rx="55" ry="18" fill="#8b6f47"/>
+  <path d="M 1695 950 Q 1750 905 1805 950" fill="#a0825c"/>
+  <rect x="1737" y="905" width="26" height="45" fill="#6b4423"/>
+  <!-- Leaves -->
+  <ellipse cx="1725" cy="880" rx="22" ry="40" fill="#4a7c59" transform="rotate(-15 1725 880)"/>
+  <ellipse cx="1750" cy="865" rx="26" ry="45" fill="#5c9b6f"/>
+  <ellipse cx="1775" cy="880" rx="22" ry="40" fill="#4a7c59" transform="rotate(15 1775 880)"/>
+  
+  <!-- Menu board on wall -->
+  <rect x="1000" y="120" width="250" height="180" fill="#2c2c2c" rx="5"/>
+  <rect x="1010" y="130" width="230" height="160" fill="#3d3d3d"/>
+  <text x="1125" y="165" font-family="Arial, sans-serif" font-size="24" fill="#f4d9a6" text-anchor="middle" font-weight="bold">MENU</text>
+  <line x1="1040" y1="180" x2="1210" y2="180" stroke="#f4d9a6" stroke-width="2"/>
+  <text x="1030" y="210" font-family="Arial, sans-serif" font-size="16" fill="#e8e8e8">Espresso ........... $3</text>
+  <text x="1030" y="235" font-family="Arial, sans-serif" font-size="16" fill="#e8e8e8">Cappuccino ..... $4</text>
+  <text x="1030" y="260" font-family="Arial, sans-serif" font-size="16" fill="#e8e8e8">Latte ................ $4.5</text>
+  
+  <!-- Bar/Counter (bottom) -->
+  <rect x="600" y="920" width="700" height="160" fill="#6b4423"/>
+  <rect x="600" y="920" width="700" height="20" fill="#8b6f47"/>
+  <!-- Counter top -->
+  <ellipse cx="950" cy="920" rx="350" ry="40" fill="#a0825c"/>
+  
+  <!-- Items on counter -->
+  <!-- Tip jar -->
+  <rect x="680" y="880" width="60" height="40" fill="transparent" stroke="#e8e8e8" stroke-width="2" rx="5"/>
+  <text x="710" y="905" font-family="Arial, sans-serif" font-size="14" fill="#2c2c2c" text-anchor="middle">TIPS</text>
+  
+  <!-- Napkins holder -->
+  <rect x="1180" y="885" width="70" height="35" fill="#c4a57b" rx="3"/>
+  
+  <!-- Wall decorations - Coffee bean art -->
+  <circle cx="1500" cy="450" r="40" fill="#4a3728"/>
+  <ellipse cx="1485" cy="445" rx="15" ry="25" fill="#3d2817" transform="rotate(-30 1485 445)"/>
+  <ellipse cx="1515" cy="445" rx="15" ry="25" fill="#3d2817" transform="rotate(30 1515 445)"/>
+  <line x1="1500" y1="425" x2="1500" y2="475" stroke="#6b4423" stroke-width="3"/>
+  
+  <!-- Another coffee bean -->
+  <circle cx="1580" cy="480" r="35" fill="#4a3728"/>
+  <ellipse cx="1568" cy="476" rx="13" ry="22" fill="#3d2817" transform="rotate(-30 1568 476)"/>
+  <ellipse cx="1592" cy="476" rx="13" ry="22" fill="#3d2817" transform="rotate(30 1592 476)"/>
+  <line x1="1580" y1="460" x2="1580" y2="500" stroke="#6b4423" stroke-width="3"/>
+</svg>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Side Up Coffee</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">Sunny Side Up</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="login.html">Log In</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Sunny Side Up</h1>
+      <p class="tagline">Start your morning the bright way</p>
+      <a href="#about" class="cta-button">Learn More</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>Our Story</h2>
+      <p>At Sunny Side Up, we believe every cup of coffee should feel like a warm sunrise. We source our beans from small, sustainable farms and roast them in-house to bring out rich, smooth flavors that brighten your day.</p>
+      <p>Whether you're grabbing a quick espresso on your commute or settling in with a latte and a good book, our cozy shop is the perfect place to slow down and savor the moment.</p>
+    </div>
+    <div class="about-image">
+      <img src="public/images/about-section.svg" alt="Inside Sunny Side Up coffee shop">
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <p class="menu-subtitle">Select your items, then place your order.</p>
+    <div class="menu-grid">
+      <div class="menu-item" data-name="Sunrise Espresso">
+        <span class="item-name">Sunrise Espresso</span>
+        <span class="item-price">$3.50</span>
+      </div>
+      <div class="menu-item" data-name="Golden Latte">
+        <span class="item-name">Golden Latte</span>
+        <span class="item-price">$5.00</span>
+      </div>
+      <div class="menu-item" data-name="Honey Cappuccino">
+        <span class="item-name">Honey Cappuccino</span>
+        <span class="item-price">$4.75</span>
+      </div>
+      <div class="menu-item" data-name="Avocado Toast">
+        <span class="item-name">Avocado Toast</span>
+        <span class="item-price">$8.50</span>
+      </div>
+      <div class="menu-item" data-name="Classic Croissant">
+        <span class="item-name">Classic Croissant</span>
+        <span class="item-price">$3.25</span>
+      </div>
+      <div class="menu-item" data-name="Acai Bowl">
+        <span class="item-name">Acai Bowl</span>
+        <span class="item-price">$9.00</span>
+      </div>
+    </div>
+    <button id="place-order-btn" class="order-btn" disabled>Place Order</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Sunny Side Up Coffee. All rights reserved.</p>
+  </footer>
+  <script>
+    const items = document.querySelectorAll('.menu-item');
+    const orderBtn = document.getElementById('place-order-btn');
+
+    items.forEach(function(item) {
+      item.addEventListener('click', function() {
+        item.classList.toggle('selected');
+        const anySelected = document.querySelector('.menu-item.selected') !== null;
+        orderBtn.disabled = !anySelected;
+      });
+    });
+  </script>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — Sunny Side Up</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Sunny Side Up</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><button id="logout-btn" class="nav-logout-btn">Log Out</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-card">
+      <h1>Good morning, <span id="user-name"></span>!</h1>
+      <p class="auth-subtitle">You're logged in to your Sunny Side Up account.</p>
+
+      <div class="dashboard-info">
+        <p><strong>Email:</strong> <span id="user-email"></span></p>
+      </div>
+
+      <a href="index.html#menu" class="auth-btn" style="display:inline-block; text-align:center; margin-top:1.5rem; text-decoration:none;">
+        Browse the Menu
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sunny Side Up Coffee. All rights reserved.</p>
+  </footer>
+
+  <script type="module">
+    import { requireLogin, logOut, watchAuthState } from './js/script.js';
+
+    // Redirect to login if not signed in
+    requireLogin();
+
+    // Fill in the user's email once Firebase confirms who is logged in
+    watchAuthState(function (user) {
+      if (user) {
+        document.getElementById('user-name').textContent  = user.displayName || user.email;
+        document.getElementById('user-email').textContent = user.email;
+      }
+    });
+
+    // Wire up the logout button
+    document.getElementById('logout-btn').addEventListener('click', async function () {
+      await logOut();
+      window.location.href = 'login.html';
+    });
+  </script>
+
+</body>
+</html>
